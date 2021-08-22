@@ -1,3 +1,19 @@
+# Table of Content
+
+
+[Markdown Syntax Demo](#Markdown-Syntax-Demo)
+
+[How to Create a Table](#How-to-Create-a-Table)
+
+[Creating a Link to a Web and Email Address](#Creating-a-Link-to-a-Web-and-Email-Address)
+
+[Uploading an Image](#Uploading-an-Image)
+
+
+
+
+
+
 # Markdown Syntax Demo
 
 We are going to learn the following:
@@ -32,6 +48,7 @@ S.No | Name | Roll No | Interests
 
 ## Uploading an Image
 
+![2000 Rupees Indian Currency Notes](https://github.com/sixpl/Markdown-Practice-72/blob/main/2000%20Notes.jpg)
 
 
 
